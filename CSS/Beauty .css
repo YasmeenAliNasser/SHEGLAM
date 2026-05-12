@@ -1,0 +1,438 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p{
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-size: 12px ;
+    line-height:20px ;
+    color: #7F8B8C;
+}
+h3{
+    font-family: "Montserrat";
+    font-weight: 800;
+    font-size: 26px ;
+    line-height:33px ;
+    color: #363636;
+    
+}
+
+
+h2{
+    font-family: "Montserrat";
+    font-weight: 800;
+    font-size: 36px ;
+    line-height:44px ;
+    /* color: #363636; */
+    position: relative;
+    z-index: 2;
+    
+}
+h5{
+    font-family: "Montserrat", serif;
+    font-weight: 800;
+    font-size: 14px ;
+    line-height:20px ;
+    color: #363636;
+}
+
+/* Navbar */
+
+ .nav-link {
+    position: relative;  
+    color: white !important;  
+    text-decoration: none;
+    padding: 5px 10px;
+    font-family: "Poppins", serif;
+    font-weight: 400;
+    font-size: 13px ;
+    line-height:20px ;
+}
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    bottom: -5px; 
+    width: 0;
+    height: 2px;
+    background-color: palevioletred;  
+    transition: width 0.4s ease-in-out;
+     
+}
+.nav-link.active::after {
+    width: 70%;
+}
+ul li a{
+    font-size: 12px;
+    line-height: 24px;
+    font-weight: 600;
+} 
+ 
+.navbar-brand {
+    color: white !important;  
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 18px ;
+    line-height:26px ;
+    text-transform: uppercase;
+   
+}
+
+#MyNav { 
+    position: fixed;
+    top: 0;
+    
+    z-index: 1000;  
+     
+}
+ 
+ .active{
+    color: black !important;
+  }
+
+  .navbar.scrolled {
+    background-color: white !important;  
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  }
+  
+  .navbar.scrolled .nav-link
+  ,.navbar.scrolled .navbar-brand {
+    color: black !important;  
+  }
+
+
+
+  /*Home  */
+.home{
+    background-image:linear-gradient(rgba(0,0,0,0.6) , rgba(0,0,0,0.6)),
+     url(https://i.pinimg.com/736x/95/b1/94/95b1946820b2b43a80696c4fc91a77a5.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.home .circle{
+    width:25px ;
+    height:25px ;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.496);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.home .circle i{
+    text-decoration: none;
+    color: white !important;
+}
+
+
+.about .imge{
+    height: 500px;
+    width: 100%;
+    z-index: 2;
+    position: relative;
+     
+}
+.about .image{
+    position: relative;
+    /* z-index: 2; */
+}
+.about .layer{
+    width: 75%;
+    height: 370px;
+    background-image: radial-gradient(#E5E5E5 10%, transparent 20%);  
+    background-size: 10px 10px; 
+    position: absolute;
+    top: 80px;
+    left: -50px;
+}
+
+.progress {
+    height: 25px;
+    border-radius: 10px; 
+    background-color: #eee; 
+    box-shadow: inset 0px 0px 5px rgba(0, 0, 0, 0.2); 
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    background-color: rgb(239, 118, 138) !important;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+   
+    color: white;
+}
+
+.about .content{
+    gap: 240px;
+}
+
+
+ .title{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+  .title .dotted {
+    
+    width: 20%;
+    height: 30px;
+    margin: auto;
+    background-image: radial-gradient(#d0cecef9 10%, transparent 20%);  
+    background-size: 10px 10px; 
+    position: absolute;
+    top: 40%;
+    
+}
+.services .card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.services .circle{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    background-color: pink;
+    border-radius: 50%;
+    text-align: center;  
+    transition: all 0.6s ease-in-out;
+}
+.services .card:hover .circle {
+    background-color: palevioletred;
+}
+
+.services .card:hover i {
+   color: white;
+}
+
+.services{
+    background-color: rgb(246, 228, 231);
+}
+
+.protofilo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+}
+
+.protofilo .card img{
+    height: 250px;
+}
+.protofilo .card{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.protofilo .card .layer{
+ position: absolute;
+ background-color: rgba(255, 192, 203, 0.705);
+ top: 5%;
+  left: 3%;
+  width: 94%;
+  height: 90%;
+ transition: all 2s;
+ opacity: 0;
+ 
+}
+
+.protofilo .card:hover .layer{
+ opacity: 1;
+}
+
+.protofilo .card i:hover{
+  color: black;
+}
+
+
+.protofilo li button{
+  color: black !important;
+  border: none;
+}
+
+ .team{
+    background-color: rgb(246, 228, 231);
+}
+
+/* Card */
+.team .inner{
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: palevioletred;
+}
+
+/* Image Container */
+.team .myimg{
+    position: relative;
+    overflow: hidden;
+}
+
+/* Images */
+.team .myimg img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+/* Zoom Image Only */
+.team .myimg:hover img{
+    transform: scale(1.2);
+}
+
+/* Overlay */
+.team .overlay{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255,255,255,0.85);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    transform: rotateY(180deg) scale(0.5);
+
+    transition: all 0.7s ease;
+}
+
+/* Show Overlay */
+.team .myimg:hover .overlay{
+    opacity: 1;
+    transform: rotateY(0deg) scale(1);
+}
+
+/* Icons */
+.team .icons{
+    display: flex;
+    gap: 15px;
+}
+
+/* Circle */
+.team .circle{
+    width: 45px;
+    height: 45px;
+    background-color: black;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+/* Icon */
+.team .circle i{
+    color: white;
+    font-size: 16px;
+    transition: all 0.4s ease;
+}
+
+/* Hover Icon */
+.team .circle:hover{
+    background-color: white;
+    border: 1px solid black;
+}
+
+.team .circle:hover i{
+    color: black;
+}
+
+/* Body */
+.team .body{
+    padding: 20px;
+}
+
+.team .body h5{
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.team .body p{
+    font-size: 17px;
+    margin: 0;
+}
+
+/* Responsive */
+@media screen and (max-width:768px){
+
+    .team .myimg img{
+        height: 400px;
+    }
+}
+
+.Contact .inner .circle {
+  width: 45px;
+    height: 45px;
+    border-radius: 50%;
+ background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.Contact .circle i{
+     
+    font-size: 16px;
+    transition: all 0.4s ease;
+}
+
+/* Hover Icon */
+.Contact .circle:hover{
+    background-color: palevioletred;
+   
+}
+
+.Contact .circle:hover i{
+    color: white;
+}
+
+.Contact input {
+    background-color: #F4F4F4;
+    border: none;
+ }
+ .Contact textarea {
+    background-color: #F4F4F4;
+    border: none;
+ }
+ .group input{
+    width: 48%;
+
+ }
+ .Contact button{
+    background-color: pink;
+ }
+ .Contact button:hover {
+    background-color: palevioletred;
+ }
+  footer{
+    background-color: palevioletred;
+ }
+ footer p{
+    color: white;
+    font-size: 16px;
+ }
